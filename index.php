@@ -3,7 +3,6 @@ require_once 'config/database.php';
 
 $pesan = $_GET['pesan'] ?? '';
 
-// Mengambil data dari tabel barang
 $stmt = $pdo->query("SELECT * FROM barang ORDER BY id DESC");
 $barang_list = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ?>
